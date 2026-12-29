@@ -9,6 +9,8 @@ on:
       - main
     paths:
       - "inject_pacman_3d.py"
+      - "ajustar_linguagens.py"
+      - "linguagens_privadas.json"
       - ".github/workflows/profile-3d.yml"
 
 jobs:
@@ -33,6 +35,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Add private repo languages to the pie chart
+        run: python ajustar_linguagens.py
 
       - name: Inject animated Pac-Man into 3D SVG
         run: python inject_pacman_3d.py

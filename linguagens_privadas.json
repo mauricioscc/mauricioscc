@@ -1,0 +1,10 @@
+{
+  "contado_em": "2026-12-29",
+  "periodo": "12 meses anteriores à contagem",
+  "commits": {
+    "TypeScript": 199,
+    "Python": 140,
+    "HTML": 106,
+    "C#": 15
+  }
+}
